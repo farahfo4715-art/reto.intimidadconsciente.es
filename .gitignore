@@ -37,3 +37,5 @@ npm-debug.log
 
 # Webhook deploy receiver (contiene secreto, no va al repo)
 deploy.php
+
+# webhook deploy verificado 2026-06-16T16:48:06Z
