@@ -1,0 +1,39 @@
+# WordPress core (no se versiona, se instala por separado)
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/xmlrpc.php
+/license.txt
+/readme.html
+/index.php
+
+# Uploads (archivos de usuario, no van en Git)
+/wp-content/uploads/
+
+# Plugins (se instalan por separado, excepto los custom)
+/wp-content/plugins/
+
+# Caché y archivos generados
+/wp-content/cache/
+/wp-content/upgrade/
+/wp-content/backup-db/
+/wp-content/advanced-cache.php
+/wp-content/wp-cache-config.php
+
+# Configuración con credenciales (NUNCA al repo)
+wp-config.php
+.env
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log
+
+# Logs
+*.log
+
+# Webhook deploy receiver (contiene secreto, no va al repo)
+deploy.php
